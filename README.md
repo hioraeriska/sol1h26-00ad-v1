@@ -5,9 +5,9 @@ Deterministic TypeScript bot for the Solana 1H Bar Paper Sprint
 RAY, SOL, WETH and WIF, ranked by net PnL on the final 72-hour
 window, with a placement prize only above the buy-and-hold baseline.
 
-![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)
-![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/hioraeriska/sol1h26-00ad-v1/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/hioraeriska/sol1h26-00ad-v1/reward.svg)
+[![make.fun · u-bryanphan-solana-1h-bar-paper-00ada55c](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/hioraeriska/sol1h26-00ad-v1/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/hioraeriska/sol1h26-00ad-v1/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
 
 ## Strategy
 
